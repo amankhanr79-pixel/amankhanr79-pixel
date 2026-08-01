@@ -1,46 +1,65 @@
-<h1 align="center">Hi 👋, I'm Aman Khan</h1>
-<h3 align="center">📊 Business Analyst | Excel • SQL • Power BI</h3>
+<h1 align="center">Hi 👋, I'm Mohammed Aman Khan</h1>
+<h3 align="center">MBA (Finance & Business Analytics) | Business Analyst / Data Analyst</h3>
 
 ---
 
-## 🚀 About Me
-I’m a **Business Analyst** passionate about turning **data into insights** and helping businesses make better decisions.  
-I enjoy working with **Excel, SQL, and Power BI** to create impactful dashboards and reports.
+### 🚀 Professional Summary
+MBA graduate in Finance & Business Analytics with hands-on skills in **SQL, Power BI, and Advanced Excel** for data analysis, dashboarding, and business reporting. Experienced in building end-to-end analytics projects — from data cleaning and querying to dashboard design and business recommendations. Skilled in requirements gathering, BRD/FRD documentation, and translating raw data into actionable business insights. Actively seeking Business Analyst / Data Analyst roles to apply analytical thinking to real business problems.
 
 ---
 
-## 🛠 Skills
-<p align="center">
-  <img src="https://img.shields.io/badge/Excel-%23217346.svg?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-%2300758F.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
+### 🛠️ Tech Stack
+
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+
+
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+
+
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+
+
+
+![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+
 
 ---
 
-## 📈 My Work
-Here are some example projects I’ve worked on:  
+### 📊 My Work
 
-| Project | Tools Used | Description |
-|---------|------------|-------------|
-| **Sales Dashboard** | Power BI, Excel | Analyzed sales trends and KPIs to boost revenue. |
-| **Customer Segmentation** | SQL, Excel | Segmented customers for targeted marketing. |
-| **Financial Report Automation** | Excel VBA | Automated monthly financial reporting. |
+**[Mobile Sales Analytics Dashboard](https://github.com/amankhanr79-pixel/Mobile-Sales-Analysis-PowerBI)**
+End-to-end Power BI dashboard analyzing mobile sales data across India — covering total sales, quantity, transactions, and average order value, with dynamic filtering by brand, model, and payment method.
 
----
+**[Online Bookstore Data Analytics](https://github.com/amankhanr79-pixel/SQL-Online-Bookstore-Analysis)**
+SQL project analyzing a large-scale online bookstore dataset using aggregation functions, joins, and date-based filtering to extract insights for inventory and sales optimization.
 
-## 📬 Connect With Me
-<p align="center">
-  <a href="https://linkedin.com/in/your-linkedin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+**[Sales Executive Performance Dashboard](https://github.com/amankhanr79-pixel/Retail-Sales-Excel-Dashboard)**
+Excel-based KPI dashboard tracking sales executive performance using Pivot Tables and Lookup functions, enabling real-time monitoring of target variance and sales trends.
 
 ---
 
-<p align="center">
-  💡 *"Data is the new oil, and I refine it into insights."*
-</p>
+### 🎓 Certifications
+- Microsoft Power BI (Self Learning) — Skill Course E-Learning Platform, July 2026
+- 30-Days SQL Micro Course — Skill Course E-Learning Platform, July 2026
+- AI Skills Passport — Microsoft & EY, Oct 2025
+
+---
+
+### 📫 Connect with Me
+[
+
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+
+](https://www.linkedin.com/in/mohammed-aman-khan-137502264)
+[
+
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+
+](mailto:amankhanr79@gmail.com)
