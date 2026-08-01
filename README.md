@@ -44,23 +44,15 @@ MBA graduate in Finance & Business Analytics with hands-on skills in **SQL, Powe
 
 ### 📊 My Work
 
-<p align="center">
-  <a href="https://github.com/amankhanr79-pixel/Mobile-Sales-Analysis-PowerBI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amankhanr79-pixel&repo=Mobile-Sales-Analysis-PowerBI&theme=default" />
-  </a>
-</p>
+**[Mobile Sales Analytics Dashboard](https://github.com/amankhanr79-pixel/Mobile-Sales-Analysis-PowerBI)**
+End-to-end Power BI dashboard analyzing mobile sales data across India — covering total sales, quantity, transactions, and average order value, with dynamic filtering by brand, model, and payment method.
 
-<p align="center">
-  <a href="https://github.com/amankhanr79-pixel/SQL-Online-Bookstore-Analysis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amankhanr79-pixel&repo=SQL-Online-Bookstore-Analysis&theme=default" />
-  </a>
-</p>
+**[Online Bookstore Data Analytics](https://github.com/amankhanr79-pixel/SQL-Online-Bookstore-Analysis)**
+SQL project analyzing a large-scale online bookstore dataset using aggregation functions, joins, and date-based filtering to extract insights for inventory and sales optimization.
 
-<p align="center">
-  <a href="https://github.com/amankhanr79-pixel/Retail-Sales-Excel-Dashboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amankhanr79-pixel&repo=Retail-Sales-Excel-Dashboard&theme=default" />
-  </a>
-</p>
+**[Sales Executive Performance Dashboard](https://github.com/amankhanr79-pixel/Retail-Sales-Excel-Dashboard)**
+Excel-based KPI dashboard tracking sales executive performance using Pivot Tables and Lookup functions, enabling real-time monitoring of target variance and sales trends.
+
 
 ---
 
