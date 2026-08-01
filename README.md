@@ -1,6 +1,16 @@
 <h1 align="center">Hi 👋, I'm Mohammed Aman Khan</h1>
 <h3 align="center">MBA (Finance & Business Analytics) | Business Analyst / Data Analyst</h3>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammed-aman-khan-137502264" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="35" height="35" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:amankhanr79@gmail.com">
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="35" height="35" alt="Gmail"/>
+  </a>
+</p>
+
 ---
 
 ### 🚀 Professional Summary
@@ -34,14 +44,23 @@ MBA graduate in Finance & Business Analytics with hands-on skills in **SQL, Powe
 
 ### 📊 My Work
 
-**[Mobile Sales Analytics Dashboard](https://github.com/amankhanr79-pixel/Mobile-Sales-Analysis-PowerBI)**
-End-to-end Power BI dashboard analyzing mobile sales data across India — covering total sales, quantity, transactions, and average order value, with dynamic filtering by brand, model, and payment method.
+<p align="center">
+  <a href="https://github.com/amankhanr79-pixel/Mobile-Sales-Analysis-PowerBI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amankhanr79-pixel&repo=Mobile-Sales-Analysis-PowerBI&theme=default" />
+  </a>
+</p>
 
-**[Online Bookstore Data Analytics](https://github.com/amankhanr79-pixel/SQL-Online-Bookstore-Analysis)**
-SQL project analyzing a large-scale online bookstore dataset using aggregation functions, joins, and date-based filtering to extract insights for inventory and sales optimization.
+<p align="center">
+  <a href="https://github.com/amankhanr79-pixel/SQL-Online-Bookstore-Analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amankhanr79-pixel&repo=SQL-Online-Bookstore-Analysis&theme=default" />
+  </a>
+</p>
 
-**[Sales Executive Performance Dashboard](https://github.com/amankhanr79-pixel/Retail-Sales-Excel-Dashboard)**
-Excel-based KPI dashboard tracking sales executive performance using Pivot Tables and Lookup functions, enabling real-time monitoring of target variance and sales trends.
+<p align="center">
+  <a href="https://github.com/amankhanr79-pixel/Retail-Sales-Excel-Dashboard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amankhanr79-pixel&repo=Retail-Sales-Excel-Dashboard&theme=default" />
+  </a>
+</p>
 
 ---
 
@@ -49,15 +68,3 @@ Excel-based KPI dashboard tracking sales executive performance using Pivot Table
 - Microsoft Power BI (Self Learning) — Skill Course E-Learning Platform, July 2026
 - 30-Days SQL Micro Course — Skill Course E-Learning Platform, July 2026
 - AI Skills Passport — Microsoft & EY, Oct 2025
-
----
-
-### 📫 Connect with Me
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
-
-(https://www.linkedin.com/in/mohammed-aman-khan-137502264)
-
-
-![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-
-(mailto:amankhanr79@gmail.com)
